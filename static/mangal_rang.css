@@ -69,3 +69,12 @@ img {
 .nav-box a:hover{
   color: #F08080;
 }
+
+.cardbox67 {
+  border: 2px solid black;
+  width: 280px;
+  padding: 12px;
+  margin: 20px 8px;
+  background-color: #f4f4f4;
+  font-family: "Redaction 70", sans-serif;
+}

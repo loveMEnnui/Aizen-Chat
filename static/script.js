@@ -5,9 +5,15 @@ async function checkAuth() {
 
     if (data.logged_in && data.user) {
       const authLink = document.getElementById("auth-link");
+      if (window.location.pathname.endsWith("login.html")) {
+        window.location.href = "/";
+        return;
+        }
       if (!authLink) return;
 
-      // Replace SignIn with the user's Discord avatar, display name, and a Logout link
+
+
+      
       authLink.outerHTML = `
         <div class="user-profile" style="display: flex; align-items: center; gap: 8px;">
           <img 
