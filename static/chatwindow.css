@@ -1,0 +1,140 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+body {
+  background-color: #F08080; 
+}
+
+.redaction-70-regular {
+  font-family: "Redaction 70", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.redaction-70-bold {
+  font-family: "Redaction 70", sans-serif;
+  font-weight: 700; 
+  font-style: normal;
+}
+
+.redaction-70-regular-italic {
+  font-family: "Redaction 70", sans-serif;
+  font-weight: 400;
+  font-style: italic;
+}
+
+.indie-flower-regular {
+  font-family: "Indie Flower", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+
+.nav-box {
+  border : 2px solid black;
+  margin-top: 2px;
+  margin-left: 8px;
+  background-color: #f4f4f4;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-family: "Redaction 70", sans-serif;
+
+
+}
+
+.nav-left, 
+.nav-right {
+  display: flex;
+  gap : 20px;
+  margin-right: 10px;
+  align-items: center;
+}
+
+.nav-left h3{
+  margin-top: 4px;
+  margin-left: 8px;
+}
+
+.nav-box img {
+  width: 15px;
+  height: auto;
+}
+
+
+.nav-box a {
+  text-decoration: none;
+   color: inherit;
+   transition : color 0.2s ease;
+}
+
+.nav-box a:hover{
+  color: #F08080;
+}
+
+
+.window7 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  max-width: 700px;
+  min-height: 650px;
+  margin: 20px auto;
+  padding: 16px;
+  border: 2px solid black;
+  background-color: #f4f4f4;
+  font-family: "Indie Flower", cursive;
+}
+
+.shit {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  width: 100%;
+  padding: 12px;
+}
+
+.shit img {
+  width: 48px;
+  height: 48px;
+  object-fit: cover;
+  border-radius: 50%;
+  flex-shrink: 0; 
+}
+
+.shit p {
+  overflow-wrap: anywhere; 
+  line-height: 1.8;
+}
+
+#retry,#edit {
+  width: 18px;
+  height: 18px;
+  border-radius: 0%;
+  margin-top: 5px;
+}
+
+#enter {
+  width: 25px;
+  height: 25px;
+  border-radius: 0%;
+  margin-top: 5px;
+}
+
+.window10 {
+  border: 2px solid black;
+  display: flex;
+  justify-content: space-around;
+  max-width: 700px;
+  min-height: 50px;
+  margin: 10px auto;
+  align-items: center;
+  background-color: #f4f4f4;
+  font-family: "Indie Flower", cursive;
+}
